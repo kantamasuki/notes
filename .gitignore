@@ -3,9 +3,4 @@
 !/.gitignore
 !/.nojekyll
 !/README.md
-!/physics/
-!/mathematics/
-!/physics/.gitkeep
-!/mathematics/.gitkeep
-!/physics/*.pdf
-!/mathematics/*.pdf
+!/*.pdf

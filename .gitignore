@@ -1,0 +1,11 @@
+# Keep only site metadata and finished PDFs in the public collection.
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/physics/
+!/mathematics/
+!/physics/.gitkeep
+!/mathematics/.gitkeep
+!/physics/*.pdf
+!/mathematics/*.pdf
